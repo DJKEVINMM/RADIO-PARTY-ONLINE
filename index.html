@@ -1,0 +1,560 @@
+<!DOCTYPE html><html lang="pt_BR"><head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,viewport-fit=cover">
+        <title>Radio PARTY VALENCIA </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com/">
+        <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+        <meta name="theme-color" content="dark light">
+        <meta property="og:image" content="assets/defautl.png">
+        <meta property="og:image:type" content="assets/default_logo.png">
+        <meta property="og:image:width" content="600">
+        <meta property="og:image:height" content="360">
+        <meta property="og:title" content="Radio Party Valencia">
+        <meta property="og:description" content="La Que Manda!">
+        <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
+        <link rel="stylesheet" href="css/main.min.css">
+        <link rel="stylesheet" href="custom.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js" defer=""></script>
+        <script src="js/main.js" defer=""></script>
+        <link href="manifest.json" rel="manifest">
+        <script>
+            window.streams = {
+                timeRefresh: 10000,
+                showHistory: true,
+                stations: [
+                    {
+                        name: "Radio Party",
+                        hash: "Online",
+                        description: "La Que Manda",
+                        logo: "assets/favorita_logo.png",
+                        album:
+                            "assets/favorita_cover.jpg",
+                        cover:
+                            "assets/favorita_cover.jpg",
+                        api: "https://miestacion.turadioonline.com.ar/cp/get_info.php?p=8286",
+                        stream_url: "https://miestacion.turadioonline.com.ar:8286/stream",
+                        tv_url: "",
+                        server: "",
+                        program: {
+                            time: " 24/7",
+                            name: "Radio Party",
+                            description: "La Que Manda",
+                        },
+                        social: {
+                            whatsapp: "https://wa.me/604875068",
+                            facebook: "https://www.facebook.com/share/1RFMjTjthp",
+                            tiktok: "https://www.tiktok.com/@djkevin_ok?_r=1&_t=ZN-93jalibydiY",
+                            instagram: "https://www.instagram.com/djkevin_inthemix?igsh=YzFhZDgwZnN3Nm5u",
+                        },
+                        apps: {
+                            android: "",
+                            ios: "",
+                        },
+                    },    
+                ],
+            };
+        </script>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&amp;display=swap" rel="stylesheet">
+        <link href="https://fonts.cdnfonts.com/css/akira-expanded" rel="stylesheet">
+    </head>
+    <body class="">
+        <div class="app">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/cd/2a/d5/cd2ad50e-6546-6f10-5a78-128bb7836829/859712679109_cover.tif/1500x1500bb.jpg" alt="cover" class="player-cover-image song-cover" height="100%" width="100%" style="opacity: 1;">
+
+            <header class="header">
+                <div class="header-wrapper flex justify-between">
+                    <a class="header-logo" href="#site">
+                        <img class="header-logo-img" src="assets/favorita_logo.png" alt="logo">
+                    </a>
+
+                    <div class="toggle-options flex items-start">
+                        <button class="btn" data-outside="offcanvas-history">
+                            <svg class="i i-compact-disc" viewBox="0 0 24 24">
+                                <path d="M6 12a6 6 0 0 1 6-6"></path>
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="2"></circle>
+                            </svg>
+                            YA SONÓ
+                        </button>
+                        <!--button class="btn" data-outside="offcanvas-stations">
+                            <svg class="i i-list" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="2"></circle>
+                                <path d="M5 4.9a10 10 0 0 0 0 14.2M7.8 7.7a6 6 0 0 0 0 8.6m8.4 0a6 6 0 0 0 0-8.6M19 19.1a10 10 0 0 0 0-14.2"></path>
+                            </svg>
+                            Multiradio
+                        </button-->
+                        <button class="btn l:none" data-outside="mobile-menu">
+                            <svg class="i i-bars" viewBox="0 0 24 24">
+                                <path d="M3 6h18M3 12h18M3 18h18"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="player song-now scrollbar flex column">
+                <div class="player-wrapper">
+                    <div class="player-cover flex column items-center justify-center g-2 items-center">
+                        <div class="player-cover-title flex column items-center justify-center uppercase text-center">
+                            <span class="song-artist fw-500 station-description m:fs-4">Los Cadillacs</span>
+                            <span class="song-name station-name fw-500 m:fs-2 fs-5 color-title">Bom Bom</span>
+                        </div>
+                        <div class="player-artwork relative">
+                            
+                            <div class="player-program"><div class="player-program-time-container"><span class="player-program-badge">On Air</span><span class="player-program-time"> 24/7</span></div><span class="player-program-name">Radio Favorita</span><span class="player-program-description">La Que Manda</span></div>
+                        <img width="600" height="600" decoding="async" loading="eager" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/cd/2a/d5/cd2ad50e-6546-6f10-5a78-128bb7836829/859712679109_cover.tif/600x600bb.jpg" style="transform: none; transition: none;"></div>
+
+                        <div class="player-controller">
+                            <div class="player-button player-button-volume">
+                                <button class="player-button player-button-volume-toggle" data-outside="player-volume">
+                                    <svg class="i i-volume-high" viewBox="0 0 24 24">
+                                        <path d="M6 9H2v6h4l5 4V5Zm9 7a5 5 0 0 0 0-8m3 12a10 10 0 0 0 0-16"></path>
+                                    </svg>
+                                </button>
+                                <div class="dropdown" id="player-volume">
+                                    <div class="player-range-wrapper">
+                                        <input aria-label="Volume" class="player-volume" max="100" min="0" name="player" type="range" value="100">
+                                        <div class="player-range-fill" style="width: 100%;"></div>
+                                        <div class="player-range-thumb" style="left: 77px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="player-button player-button-backward-step" hidden="">
+                                <svg class="i i-backward-step" viewBox="0 0 24 24">
+                                    <path d="M6 5v14M18 4v16L8 12Z"></path>
+                                </svg>
+                            </button>
+
+                            <button aria-label="Play/Pause" class="player-button player-button-play flex-none">
+                                <svg class="i i-play" viewBox="0 0 24 24">
+                                    <path d="m7 3 14 9-14 9z"></path>
+                                </svg>
+                            </button>
+
+                            <button class="player-button player-button-forward-step" hidden="">
+                                <svg class="i i-forward-step" viewBox="0 0 24 24">
+                                    <path d="M18 5v14M6 4v16l10-8Z"></path>
+                                </svg>
+                            </button>
+
+                            <button class="player-button player-button-lyrics" data-outside="modal-lyrics">
+                                <svg class="i i-list-music" viewBox="0 0 24 24">
+                                    <path d="M16 8h6V3h-6v15M2 3h9M2 8h9m-9 5h3"></path>
+                                    <circle cx="12" cy="18" r="4"></circle>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <svg class="visualizer-filter">
+                <defs>
+                    <filter id="gooey" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"></feGaussianBlur>
+                        <feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 35 -20" result="gooey"></feColorMatrix>
+                        <feComposite in="SourceGraphic" in2="gooey" operator="atop"></feComposite>
+                    </filter>
+                </defs>
+            </svg>
+            <div class="visualizer"></div>
+
+            <aside class="offcanvas scrollbar" id="offcanvas-stations">
+                <button data-close="" aria-label="close" class="btn">
+                    <svg class="i i-xmark" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+                </button>
+                <div class="offcanvas-content">
+                    <div class="stations column flex g-1" id="stations"><button class="station is-active" data-index="0" data-hash="favorita"><img class="station-img" src="assets/favorita_cover.jpg" alt="station" height="160" width="160"></button></div>
+                </div>
+            </aside>
+
+            <aside class="offcanvas scrollbar" id="offcanvas-history">
+                <button data-close="" aria-label="close" class="btn">
+                    <svg class="i i-xmark" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+                </button>
+                <div class="offcanvas-content">
+                    <div class="stations column flex g-0.5" id="history"></div>
+                </div>
+            </aside>
+            <div class="modal" id="modal-lyrics">
+                <div class="modal-content">
+                    <div class="modal-title color-title flex items-center justify-between">
+                        <h2 class="modal-title-text m:fs-3 fs-5 fw-500">Letra</h2>
+                        <button data-close="" aria-label="close">
+                            <svg class="i i-xmark" viewBox="0 0 24 24">
+                                <path d="M18 6 6 18M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="modal-body scrollbar" id="lyrics"><p>Letra no disponible</p></div>
+                </div>
+            </div>
+            <div class="modal-video" id="modal-tv">
+                <button data-close="" aria-label="close" class="btn">
+                    <svg class="i i-xmark" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+                </button>
+                <div class="modal-body-video"></div>
+            </div>
+            <div class="modal-overlay"></div>
+            <div class="mobile-menu" id="mobile-menu">
+                <footer class="footer">
+                    <div class="footer-wrapper column flex">
+                        <div class="footer-tv"></div>
+                        <div class="footer-app flex wrap g-0.75"><a class="player-apps-item" href="" target="_blank"><img src="assets/app/android.svg" alt="android" height="48" width="163"></a><a class="player-apps-item" href="" target="_blank"><img src="assets/app/ios.svg" alt="ios" height="48" width="143"></a></div>
+                        <div class="footer-copyright">
+                            <small><strong>© Radio Party Valencia</strong> — DJKEVINPRODUCCIONES</small>
+                        </div>
+                    </div>
+                </footer>
+
+                <div class="player-social flex wrap"><a class="player-social-item" href="https://wa.me/604875069" target="_blank"><svg class="i i-whatsapp" viewBox="0 0 24 24"><circle cx="9" cy="9" r="1"></circle><circle cx="15" cy="15" r="1"></circle><path d="M8 9a7 7 0 0 0 7 7m-9 5.2A11 11 0 1 0 2.8 18L2 22Z"></path></svg></a><a class="player-social-item" href="https://www.facebook.com/share/1RFMjTjthp" target="_blank"><svg class="i i-facebook" viewBox="0 0 24 24"><path d="M17 14h-3v8h-4v-8H7v-4h3V7a5 5 0 0 1 5-5h3v4h-3q-1 0-1 1v3h4Z"></path></svg></a><a class="player-social-item" href="https://www.tiktok.com/@djkevin_ok?_r=1&_t=ZN-93jalibydiY" target="_blank"><svg class="i i-tiktok" viewBox="0 0 24 24"><path d="M22 6v5q-4 0-6-2v7a7 7 0 1 1-5-6.7m0 6.7a2 2 0 1 0-2 2 2 2 0 0 0 2-2V1h5q2 5 6 5"></path></svg></a><a class="player-social-item" href="https://www.instagram.com/djkevin_inthemix?igsh=YzFhZDgwZnN3Nm5u" target="_blank"><svg class="i i-instagram" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><rect width="20" height="20" x="2" y="2" rx="5"></rect><path d="M17.5 6.5h0"></path></svg></a></div>
+            </div>
+        </div>
+        <script>
+(() => {
+  const station = (window.streams?.stations?.[0]) || null;
+  if (!station?.api) return;
+
+  const REFRESH_MS = window.streams?.timeRefresh || 10000;
+
+  function cleanText(s) {
+    return String(s || "")
+      .replace(/<br\s*\/?>/gi, " ")   // quita <br>
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function parseLine(line) {
+    if (!line) return null;
+
+    line = cleanText(line);
+
+    // quita numeración al inicio: "1.) " / "12.) "
+    line = line.replace(/^\s*\d+\s*[\)\.\-:]+\s*/g, "").trim();
+
+    // separa por " - "
+    const idx = line.indexOf(" - ");
+    if (idx === -1) return { artist: "", title: line };
+
+    return {
+      artist: cleanText(line.slice(0, idx)),
+      title: cleanText(line.slice(idx + 3))
+    };
+  }
+
+  // Cache 24h
+  const CACHE_KEY = "rfm_art_cache_v3";
+  const TTL = 24 * 60 * 60 * 1000;
+  const cache = (() => {
+    try { return JSON.parse(localStorage.getItem(CACHE_KEY) || "{}"); } catch { return {}; }
+  })();
+  function cacheGet(k) {
+    const it = cache[k];
+    if (!it) return null;
+    if (Date.now() - it.t > TTL) return null;
+    return it.u;
+  }
+  function cacheSet(k, url) {
+    cache[k] = { u: url, t: Date.now() };
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch {}
+  }
+
+  function isNonSong(artist, title) {
+    const raw = `${artist} ${title}`.toLowerCase();
+    return /(drops?|promo|promoción|tip|jingle|ident|sinton|pagina web|24 horas|musica sin|interrupciones)/i.test(raw);
+  }
+
+  async function itunesArt(artist, title) {
+    const q = encodeURIComponent(`${artist} ${title}`.trim());
+    const url = `https://itunes.apple.com/search?term=${q}&media=music&entity=song&limit=1`;
+    const r = await fetch(url, { cache: "no-store" });
+    const j = await r.json();
+    const art = j?.results?.[0]?.artworkUrl100 || "";
+    return art ? art.replace("100x100bb", "300x300bb") : "";
+  }
+
+  async function deezerArt(artist, title) {
+    // Deezer búsqueda pública
+    const q = encodeURIComponent(`${artist} ${title}`.trim());
+    const url = `https://api.deezer.com/search?q=${q}&limit=1&output=jsonp`;
+    // Deezer no da CORS limpio: usamos JSONP
+    return new Promise((resolve) => {
+      const cb = "dz_cb_" + Math.random().toString(36).slice(2);
+      window[cb] = (data) => {
+        try {
+          const cover =
+            data?.data?.[0]?.album?.cover_big ||
+            data?.data?.[0]?.album?.cover_medium ||
+            "";
+          resolve(cover);
+        } catch { resolve(""); }
+        delete window[cb];
+        script.remove();
+      };
+      const script = document.createElement("script");
+      script.src = `${url}&callback=${cb}`;
+      script.onerror = () => {
+        delete window[cb];
+        script.remove();
+        resolve("");
+      };
+      document.body.appendChild(script);
+    });
+  }
+
+  async function fetchArtwork(artist, title) {
+    if (!title) return "";
+
+    // si es “no canción” no buscamos
+    if (isNonSong(artist, title)) return "";
+
+    const key = `${artist} - ${title}`.toLowerCase();
+    const cached = cacheGet(key);
+    if (cached) return cached;
+
+    // 1) iTunes
+    try {
+      const a1 = await itunesArt(artist, title);
+      if (a1) { cacheSet(key, a1); return a1; }
+    } catch {}
+
+    // 2) Deezer fallback
+    try {
+      const a2 = await deezerArt(artist, title);
+      if (a2) { cacheSet(key, a2); return a2; }
+    } catch {}
+
+    return "";
+  }
+
+  async function renderHistory(lines, fallbackArt) {
+    const el = document.getElementById("history");
+    if (!el) return;
+    el.innerHTML = "";
+
+    const items = lines.map(parseLine).filter(Boolean).slice(0, 20);
+
+    const cards = items.map((item) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "station station-history-item";
+
+      const img = document.createElement("img");
+      img.src = station.logo || station.cover || station.album || fallbackArt || "";
+      img.alt = "art";
+      img.loading = "lazy";
+
+      const text = document.createElement("div");
+      text.className = "history-text";
+
+      const t = document.createElement("div");
+      t.className = "history-title";
+      t.textContent = item.title || "—";
+
+      const a = document.createElement("div");
+      a.className = "history-artist";
+      a.textContent = item.artist || station.name || "";
+
+      text.appendChild(t);
+      text.appendChild(a);
+
+      card.appendChild(img);
+      card.appendChild(text);
+      el.appendChild(card);
+
+      return { img, item };
+    });
+
+    // Actualiza carátulas por item (con concurrencia)
+    const LIMIT = 4;
+    let i = 0;
+    async function worker() {
+      while (i < cards.length) {
+        const idx = i++;
+        const { img, item } = cards[idx];
+        const art = await fetchArtwork(item.artist, item.title);
+        if (art) img.src = art;
+      }
+    }
+    await Promise.all(Array.from({ length: LIMIT }, worker));
+  }
+
+  async function updateHistory() {
+    try {
+      const r = await fetch(station.api, { cache: "no-store" });
+      const data = await r.json();
+
+      const history = Array.isArray(data.history) ? data.history : [];
+      const currentArt = data.art || "";
+
+      renderHistory(history, currentArt);
+    } catch {}
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    // limpia cache viejo si quieres forzar nuevas carátulas
+    // localStorage.removeItem("rfm_art_cache_v2");
+
+    updateHistory();
+    setInterval(updateHistory, REFRESH_MS);
+  });
+})();
+</script>
+<script>
+(() => {
+  // ====== CONFIG ======
+  const SEL_ARTIST = ".song-artist";
+  const SEL_TITLE  = ".song-name";
+  const SEL_MAIN_COVER = ".player-artwork img";
+  const SEL_BG_COVER   = ".player-cover-image.song-cover, .song-cover, .player-cover-image";
+
+  // Tus placeholders (ajusta si usas otros)
+  const PLACEHOLDERS = [
+    "assets/cover.png",
+    "assets/cover-plus.png",
+    "assets/default_logo.png"
+  ];
+
+  // Cache para no pedir lo mismo 20 veces
+  const cache = new Map(); // key -> url
+
+  function norm(s){
+    return (s || "")
+      .replace(/\s+/g, " ")
+      .replace(/<br\s*\/?>/gi, " ")
+      .trim();
+  }
+
+  function isPlaceholder(src){
+    if(!src) return true;
+    return PLACEHOLDERS.some(p => src.includes(p));
+  }
+
+  function itunesUrl(artist, title){
+    const term = encodeURIComponent(`${artist} ${title}`.trim());
+    return `https://itunes.apple.com/search?term=${term}&media=music&limit=1`;
+  }
+
+  async function fetchCover(artist, title){
+    const a = norm(artist);
+    const t = norm(title);
+
+    if(!a && !t) return "";
+
+    const key = `${a}||${t}`.toLowerCase();
+    if(cache.has(key)) return cache.get(key);
+
+    try{
+      const res = await fetch(itunesUrl(a, t), { mode: "cors" });
+      const data = await res.json();
+      const item = data && data.results && data.results[0];
+      let art = item && (item.artworkUrl600 || item.artworkUrl100 || item.artworkUrl60) || "";
+      if(art && art.includes("100x100")) art = art.replace("100x100", "600x600");
+      if(art && art.includes("60x60")) art = art.replace("60x60", "600x600");
+
+      cache.set(key, art || "");
+      return art || "";
+    }catch(e){
+      cache.set(key, "");
+      return "";
+    }
+  }
+
+  function setCovers(url){
+    if(!url) return;
+
+    // cover cuadrado central
+    const main = document.querySelector(SEL_MAIN_COVER);
+    if(main && (isPlaceholder(main.src) || main.src === "")) main.src = url;
+
+    // fondo blur
+    document.querySelectorAll(SEL_BG_COVER).forEach(img => {
+      if(isPlaceholder(img.src) || img.src === "") img.src = url;
+    });
+  }
+
+  async function updateNowPlayingCover(){
+    const artistEl = document.querySelector(SEL_ARTIST);
+    const titleEl  = document.querySelector(SEL_TITLE);
+    const artist = norm(artistEl ? artistEl.textContent : "");
+    const title  = norm(titleEl ? titleEl.textContent : "");
+
+    // evita disparar si todavía está en "Artist/Song"
+    if(!artist || !title || /^(artist|artista)$/i.test(artist) || /^(song|cancion|canción)$/i.test(title)) return;
+
+    // Busca carátula con la MISMA lógica que usaremos para el historial
+    const cover = await fetchCover(artist, title);
+    if(cover) setCovers(cover);
+  }
+
+  async function updateHistoryCovers(){
+    const items = document.querySelectorAll("#history .station-history-item");
+    if(!items.length) return;
+
+    // Recorre items y asigna carátula por canción
+    for(const item of items){
+      const titleNode = item.querySelector(".station-name, .song-name, .history-title, .title");
+      const artistNode = item.querySelector(".station-description, .song-artist, .history-artist, .artist");
+
+      const title = norm(titleNode ? titleNode.textContent : "");
+      const artist = norm(artistNode ? artistNode.textContent : "");
+
+      // Si en tu historial viene todo en un solo texto tipo "Artista - Canción"
+      // intenta partirlo:
+      let a = artist, t = title;
+      if(!a && t.includes(" - ")){
+        const parts = t.split(" - ");
+        a = norm(parts[0]);
+        t = norm(parts.slice(1).join(" - "));
+      }
+
+      const img = item.querySelector("img");
+      if(!img) continue;
+
+      // Si ya tiene una carátula real, no tocar
+      if(img.src && !isPlaceholder(img.src) && !img.src.includes("assets/")) continue;
+
+      const cover = await fetchCover(a, t);
+      if(cover) img.src = cover;
+    }
+  }
+
+  // ====== SINCRONIZACIÓN INMEDIATA ======
+  // 1) Cuando cambie el texto de artista/canción -> actualizar cover principal YA
+  const metaObs = new MutationObserver(() => {
+    // sin setTimeout: lo lanzamos inmediato (async)
+    updateNowPlayingCover();
+  });
+
+  function bindMetaObserver(){
+    const a = document.querySelector(SEL_ARTIST);
+    const t = document.querySelector(SEL_TITLE);
+    if(a) metaObs.observe(a, { childList: true, subtree: true, characterData: true });
+    if(t) metaObs.observe(t, { childList: true, subtree: true, characterData: true });
+  }
+
+  // 2) Cuando el historial se renderice/actualice -> cargar carátulas por item
+  const historyEl = document.getElementById("history");
+  const histObs = new MutationObserver(() => {
+    updateHistoryCovers();
+  });
+
+  function bindHistoryObserver(){
+    if(historyEl) histObs.observe(historyEl, { childList: true, subtree: true });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    bindMetaObserver();
+    bindHistoryObserver();
+
+    // primer render
+    updateNowPlayingCover();
+    updateHistoryCovers();
+  });
+})();
+</script>
+    
+
+
+</body></html>
